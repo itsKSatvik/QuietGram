@@ -2,6 +2,19 @@
 
 Android 8+ companion for official Instagram and YouTube. To update the original test build from a Mac, run `adb install -r ~/Downloads/QuietGram-0.2.apk`. Reopen QuietGram and check the Active indicator. If needed, re-enable QuietGram in Android Accessibility settings. The new service subscribes to Instagram and YouTube events. Disable it to revoke access.
 
+## User Manual
+1. Open QuietGram.
+2. Select Study mode.
+3. Tap Accessibility settings.
+4. Find QuietGram under Downloaded apps or Installed services.
+5. Enable it if you're comfortable granting Accessibility access.
+6. Return to QuietGram and check whether it says Active.
+
+If it is not working then using adb devices download
+adb devices
+adb install -r ~/Downloads/QuietGram-0.2.apk
+Turn off USB Debugging in your phone.
+
 ## Controls
 
 On means block. Social and Study initially block Instagram Home, Explore, Reels including shared Reels, and YouTube Shorts. Exam also blocks Stories and Instants in Instagram. Customise each separately. A break suspends both apps. An optional daily schedule temporarily selects Study, including overnight. Scheduled changes apply on the next screen check. The Home cover position setting is shared by all modes.
